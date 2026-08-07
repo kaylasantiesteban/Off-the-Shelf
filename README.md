@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./public/screenshots/hero.png" alt="Off the Shelf homepage" width="100%" />
-
 # 📚 Off the Shelf
 
 ### A living record of challenged stories—and what you can do.
@@ -22,41 +20,59 @@ Book-challenge information is often scattered across databases, news articles, s
 
 The goal is not only to show where censorship is happening, but to help visitors understand what they can do next.
 
-## ✨ Explore the project
-
-### See activity across the United States
-
-<img src="./public/screenshots/map.png" alt="Interactive United States book challenge map" width="100%" />
-
-The map separates documented public-school bans from broader reported challenges. Missing information is never presented as zero, and every state links to a dedicated profile.
-
-### Pick up a challenged story
-
-<img src="./public/screenshots/bookshelf.png" alt="Book record opened from the interactive bookshelf" width="100%" />
-
-The visual bookshelf includes dozens of frequently challenged titles. Visitors can search, filter, open detailed book records, find library copies, and build a shareable reading list.
-
-### Turn information into action
-
-<img src="./public/screenshots/action-center.png" alt="Off the Shelf civic action center" width="100%" />
-
-The action center helps visitors find representatives and public meetings, report a local challenge, prepare public comments, and generate an advocacy letter.
-
 ## 💌 Features
 
 - 🗺️ Two-lens interactive United States map
 - 📖 Multi-shelf challenged-book library
-- 🔎 Search and topic filters
+- 🔎 Search by title, author, or subject
+- 🏷️ Topic-based book filters
 - ⭐ Device-local reading lists
 - 🔗 Shareable reading-list links
 - 📍 Individual state profiles
 - 🕰️ American censorship timeline
 - 🧾 Transparent sources and methodology
-- 🏛️ Representative and meeting resources
+- 🏛️ Representative and public-meeting resources
 - ✍️ Advocacy letter generator
 - 📣 Local challenge-reporting tools
+- 🗣️ Public-comment preparation
 - ⌨️ Keyboard-accessible interactions
 - 📱 Responsive mobile and desktop layouts
+
+## 🗺️ Interactive map
+
+The map separates two related but different categories:
+
+- Documented public-school book bans
+- Broader reported book challenges
+
+Missing information is never presented as zero. Every state is selectable and links to a dedicated profile containing available data, context, methodology, and action resources.
+
+## 📖 Interactive bookshelf
+
+The visual bookshelf contains dozens of frequently challenged books.
+
+Visitors can:
+
+- Search and filter the collection
+- Select individual book spines
+- Read original book summaries
+- Review commonly reported challenge reasons
+- Find copies through WorldCat
+- Access additional research resources
+- Discover related books
+- Build and share a reading list
+
+## 📣 Civic-action tools
+
+The action center helps visitors move from information to participation through:
+
+- Local challenge reporting
+- Representative lookup
+- Public-meeting resources
+- Advocacy planning
+- Custom letter generation
+- Public-comment preparation
+- Downloadable meeting materials
 
 ## 📊 Data and methodology
 
@@ -75,7 +91,16 @@ Primary information and definitions come from:
 
 ## 🎨 Design direction
 
-The visual system draws from editorial collage, archival library materials, print activism, hand-drawn typography, vintage civic publications, and the project’s original illustrated concept.
+The visual system draws inspiration from:
+
+- Editorial collage
+- Archival library materials
+- Print activism
+- Hand-drawn typography
+- Vintage civic publications
+- The project’s original illustrated concept
+
+The color palette combines paper white, soft pink, warm taupe, ink black, and deep burgundy.
 
 The Capitol photograph is based on *Front View of the United States Capitol in 2019*, available under the CC0 public-domain dedication through Wikimedia Commons.
 
@@ -126,14 +151,9 @@ app/
         └── page.tsx         Individual state profiles
 
 public/
-├── screenshots/
-│   ├── hero.png
-│   ├── map.png
-│   ├── bookshelf.png
-│   └── action-center.png
-├── capitol.jpg
-├── favicon.svg
-└── og.png
+├── capitol.jpg              Credited Capitol photograph
+├── favicon.svg              Project icon
+└── og.png                   Social-sharing image
 ```
 
 ## ♿ Accessibility
@@ -142,11 +162,11 @@ The project includes:
 
 - Keyboard-accessible controls
 - Visible focus states
-- Semantic page landmarks
+- Semantic headings and page landmarks
 - Accessible names for interactive elements
 - Screen-reader status announcements
 - Responsive mobile layouts
-- Text alternatives for project images
+- Text alternatives for project imagery
 
 Accessibility testing and improvement remain an ongoing part of the project.
 
@@ -154,11 +174,12 @@ Accessibility testing and improvement remain an ongoing part of the project.
 
 - Historical map controls
 - State-to-state comparison
-- ZIP-code-based local results
+- ZIP-code-based local resources
 - Live school-board and library meeting data
 - Downloadable CSV and JSON datasets
 - Community correction submissions
 - Challenge outcome tracking
+- Automated accessibility tests
 
 ## ⚠️ Important note
 
